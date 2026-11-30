@@ -1,0 +1,234 @@
+{
+  "event": "Hero World Challenge",
+  "course": "Albany Golf Club, New Providence, Bahamas",
+  "date": "2026-12-04",
+  "sims": 40000,
+  "cut_line": 0,
+  "params": {
+    "sigma_form": 1.0,
+    "sigma_round": 2.6
+  },
+  "field_size": 20,
+  "results": [
+    {
+      "name": "Scheffler, Scottie",
+      "skill": 2.837,
+      "win_pct": 21.59,
+      "top5_pct": 60.52,
+      "top10_pct": 83.37,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 5.6,
+      "notes": "DG from 2026-09-24 (last known)"
+    },
+    {
+      "name": "Schauffele, Xander",
+      "skill": 1.845,
+      "win_pct": 8.09,
+      "top5_pct": 36.3,
+      "top10_pct": 64.33,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 8.5,
+      "notes": "DG from 2026-10-08 (last known)"
+    },
+    {
+      "name": "Gotterup, Chris",
+      "skill": 1.727,
+      "win_pct": 6.91,
+      "top5_pct": 33.54,
+      "top10_pct": 61.78,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 8.9,
+      "notes": "DG from 2026-09-24 (last known)"
+    },
+    {
+      "name": "Fitzpatrick, Matt",
+      "skill": 1.676,
+      "win_pct": 6.85,
+      "top5_pct": 32.74,
+      "top10_pct": 60.54,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.1,
+      "notes": "DG from 2026-08-27 (last known)"
+    },
+    {
+      "name": "Young, Cameron",
+      "skill": 1.686,
+      "win_pct": 6.75,
+      "top5_pct": 32.66,
+      "top10_pct": 60.51,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.1,
+      "notes": "DG from 2026-09-24 (last known)"
+    },
+    {
+      "name": "Burns, Sam",
+      "skill": 1.572,
+      "win_pct": 5.95,
+      "top5_pct": 30.9,
+      "top10_pct": 58.52,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.3,
+      "notes": "DG from 2026-09-24 (last known)"
+    },
+    {
+      "name": "Kim, Si Woo",
+      "skill": 1.451,
+      "win_pct": 5.07,
+      "top5_pct": 27.72,
+      "top10_pct": 54.82,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.9,
+      "notes": "DG from 2026-09-24 (last known)"
+    },
+    {
+      "name": "Gerard, Ryan",
+      "skill": 1.348,
+      "win_pct": 4.73,
+      "top5_pct": 26.05,
+      "top10_pct": 53.02,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.1,
+      "notes": "DG from 2026-11-05 (last known)"
+    },
+    {
+      "name": "Matsuyama, Hideki",
+      "skill": 1.332,
+      "win_pct": 4.45,
+      "top5_pct": 25.39,
+      "top10_pct": 51.69,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.3,
+      "notes": "DG from 2026-10-08 (last known)"
+    },
+    {
+      "name": "Thomas, Justin",
+      "skill": 1.281,
+      "win_pct": 4.16,
+      "top5_pct": 24.41,
+      "top10_pct": 50.98,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.4,
+      "notes": "DG from 2026-10-08 (last known)"
+    },
+    {
+      "name": "MacIntyre, Robert",
+      "skill": 1.197,
+      "win_pct": 3.9,
+      "top5_pct": 22.79,
+      "top10_pct": 48.79,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.7,
+      "notes": "DG from 2026-08-27 (last known)"
+    },
+    {
+      "name": "Bridgeman, Jacob",
+      "skill": 1.18,
+      "win_pct": 3.78,
+      "top5_pct": 22.33,
+      "top10_pct": 48.16,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.8,
+      "notes": "DG from 2026-10-08 (last known)"
+    },
+    {
+      "name": "Kim, Tom",
+      "skill": 1.207,
+      "win_pct": 3.66,
+      "top5_pct": 22.88,
+      "top10_pct": 49.05,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.7,
+      "notes": "DG from 2026-10-29 (last known)"
+    },
+    {
+      "name": "Spaun, J.J.",
+      "skill": 1.058,
+      "win_pct": 3.13,
+      "top5_pct": 20.14,
+      "top10_pct": 45.24,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 11.1,
+      "notes": "DG from 2026-08-27 (last known)"
+    },
+    {
+      "name": "Brennan, Michael",
+      "skill": 0.908,
+      "win_pct": 2.71,
+      "top5_pct": 17.75,
+      "top10_pct": 41.84,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 11.6,
+      "notes": "DG from 2026-11-19 (last known)"
+    },
+    {
+      "name": "Woods, Tiger",
+      "skill": 0.7,
+      "win_pct": 1.89,
+      "top5_pct": 14.5,
+      "top10_pct": 36.7,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 12.3,
+      "notes": "Estimated \u2014 no recent DG data; partial season; Albany specialist"
+    },
+    {
+      "name": "Fowler, Rickie",
+      "skill": 0.624,
+      "win_pct": 1.85,
+      "top5_pct": 13.72,
+      "top10_pct": 35.18,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 12.5,
+      "notes": "DG from 2026-10-08 (last known)"
+    },
+    {
+      "name": "Bradley, Keegan",
+      "skill": 0.61,
+      "win_pct": 1.82,
+      "top5_pct": 13.62,
+      "top10_pct": 34.83,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 12.6,
+      "notes": "DG from 2026-11-19 (last known)"
+    },
+    {
+      "name": "Bhatia, Akshay",
+      "skill": 0.606,
+      "win_pct": 1.74,
+      "top5_pct": 13.43,
+      "top10_pct": 34.78,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 12.6,
+      "notes": "DG from 2026-08-27 (last known)"
+    },
+    {
+      "name": "Straka, Sepp",
+      "skill": 0.18,
+      "win_pct": 0.96,
+      "top5_pct": 8.6,
+      "top10_pct": 25.87,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 13.9,
+      "notes": "DG from 2026-11-19 (last known)"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "event": "Hero World Challenge",
+  "course": "Albany Golf Club, New Providence, Bahamas",
+  "date": "2026-12-04",
+  "cut_line": 0,
+  "source": "FALLBACK — DataGolf API blocked by egress proxy (feeds.datagolf.com:443 403 Forbidden). Skill values taken from most-recent prior DataGolf pull for each player; course-fit adjustments are proxies from last known appearance. Tiger Woods skill estimated (no recent tour data). No cut: 20-player invitational.",
+  "players": [
+    {"name": "Scheffler, Scottie", "skill": 2.827, "adjustment": 0.010, "notes": "DG from 2026-09-24 (last known)"},
+    {"name": "Fitzpatrick, Matt", "skill": 1.728, "adjustment": -0.052, "notes": "DG from 2026-08-27 (last known)"},
+    {"name": "Burns, Sam", "skill": 1.709, "adjustment": -0.137, "notes": "DG from 2026-09-24 (last known)"},
+    {"name": "Schauffele, Xander", "skill": 1.581, "adjustment": 0.264, "notes": "DG from 2026-10-08 (last known)"},
+    {"name": "Kim, Si Woo", "skill": 1.558, "adjustment": -0.107, "notes": "DG from 2026-09-24 (last known)"},
+    {"name": "Gotterup, Chris", "skill": 1.530, "adjustment": 0.197, "notes": "DG from 2026-09-24 (last known)"},
+    {"name": "Young, Cameron", "skill": 1.419, "adjustment": 0.267, "notes": "DG from 2026-09-24 (last known)"},
+    {"name": "Bridgeman, Jacob", "skill": 1.420, "adjustment": -0.240, "notes": "DG from 2026-10-08 (last known)"},
+    {"name": "Matsuyama, Hideki", "skill": 1.353, "adjustment": -0.021, "notes": "DG from 2026-10-08 (last known)"},
+    {"name": "Gerard, Ryan", "skill": 1.250, "adjustment": 0.098, "notes": "DG from 2026-11-05 (last known)"},
+    {"name": "Spaun, J.J.", "skill": 1.187, "adjustment": -0.129, "notes": "DG from 2026-08-27 (last known)"},
+    {"name": "MacIntyre, Robert", "skill": 1.179, "adjustment": 0.018, "notes": "DG from 2026-08-27 (last known)"},
+    {"name": "Thomas, Justin", "skill": 1.145, "adjustment": 0.136, "notes": "DG from 2026-10-08 (last known)"},
+    {"name": "Brennan, Michael", "skill": 1.150, "adjustment": -0.242, "notes": "DG from 2026-11-19 (last known)"},
+    {"name": "Kim, Tom", "skill": 1.111, "adjustment": 0.096, "notes": "DG from 2026-10-29 (last known)"},
+    {"name": "Fowler, Rickie", "skill": 0.935, "adjustment": -0.311, "notes": "DG from 2026-10-08 (last known)"},
+    {"name": "Bradley, Keegan", "skill": 0.800, "adjustment": -0.190, "notes": "DG from 2026-11-19 (last known)"},
+    {"name": "Bhatia, Akshay", "skill": 0.765, "adjustment": -0.159, "notes": "DG from 2026-08-27 (last known)"},
+    {"name": "Woods, Tiger", "skill": 0.650, "adjustment": 0.050, "notes": "Estimated — no recent DG data; partial season; Albany specialist"},
+    {"name": "Straka, Sepp", "skill": 0.247, "adjustment": -0.067, "notes": "DG from 2026-11-19 (last known)"}
+  ]
+}
