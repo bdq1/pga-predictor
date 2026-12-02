@@ -1,0 +1,129 @@
+{
+  "event": "Hero World Challenge",
+  "course": "Albany GC",
+  "date": "2026-12-03",
+  "cut_line": 50,
+  "source": "DataGolf API (player-decompositions + pre-tournament + skill-ratings)",
+  "players": [
+    {
+      "name": "Scheffler, Scottie",
+      "skill": 2.78,
+      "adjustment": 0.114,
+      "notes": "DG fit +0.11 (hist +0.19, fit -0.04)"
+    },
+    {
+      "name": "Schauffele, Xander",
+      "skill": 1.587,
+      "adjustment": 0.254,
+      "notes": "DG fit +0.25 (hist +0.06, fit -0.06)"
+    },
+    {
+      "name": "Young, Cameron",
+      "skill": 1.382,
+      "adjustment": 0.247,
+      "notes": "DG fit +0.25 (hist +0.08, fit -0.07)"
+    },
+    {
+      "name": "Kim, Si Woo",
+      "skill": 1.518,
+      "adjustment": 0.076,
+      "notes": "DG fit +0.08 (hist -0.05, fit +0.04)"
+    },
+    {
+      "name": "Fitzpatrick, Matt",
+      "skill": 1.678,
+      "adjustment": -0.173,
+      "notes": "DG fit -0.17 (hist +0.04, fit -0.01)"
+    },
+    {
+      "name": "Spaun, J.J.",
+      "skill": 1.436,
+      "adjustment": 0.064,
+      "notes": "DG fit +0.06 (hist +0.01, fit +0.02)"
+    },
+    {
+      "name": "Kim, Tom",
+      "skill": 1.176,
+      "adjustment": 0.303,
+      "notes": "DG fit +0.30 (hist +0.05, fit +0.03)"
+    },
+    {
+      "name": "Burns, Sam",
+      "skill": 1.668,
+      "adjustment": -0.19,
+      "notes": "DG fit -0.19 (hist +0.05, fit -0.07)"
+    },
+    {
+      "name": "Gotterup, Chris",
+      "skill": 1.494,
+      "adjustment": -0.022,
+      "notes": "DG fit -0.02 (hist -0.06, fit -0.10)"
+    },
+    {
+      "name": "Thomas, Justin",
+      "skill": 1.074,
+      "adjustment": 0.357,
+      "notes": "DG fit +0.36 (hist +0.20, fit -0.04)"
+    },
+    {
+      "name": "Gerard, Ryan",
+      "skill": 1.285,
+      "adjustment": 0.13,
+      "notes": "DG fit +0.13 (hist -0.05, fit -0.02)"
+    },
+    {
+      "name": "Bridgeman, Jacob",
+      "skill": 1.478,
+      "adjustment": -0.216,
+      "notes": "DG fit -0.22 (hist -0.05, fit -0.00)"
+    },
+    {
+      "name": "Matsuyama, Hideki",
+      "skill": 1.142,
+      "adjustment": 0.081,
+      "notes": "DG fit +0.08 (hist +0.07, fit +0.00)"
+    },
+    {
+      "name": "MacIntyre, Robert",
+      "skill": 1.215,
+      "adjustment": -0.006,
+      "notes": "DG fit -0.01 (hist +0.01, fit -0.04)"
+    },
+    {
+      "name": "Brennan, Michael",
+      "skill": 1.135,
+      "adjustment": -0.039,
+      "notes": "DG fit -0.04 (hist -0.05, fit -0.08)"
+    },
+    {
+      "name": "Bradley, Keegan",
+      "skill": 0.752,
+      "adjustment": 0.137,
+      "notes": "DG fit +0.14 (hist +0.05, fit -0.03)"
+    },
+    {
+      "name": "Bhatia, Akshay",
+      "skill": 0.758,
+      "adjustment": -0.201,
+      "notes": "DG fit -0.20 (hist +0.03, fit -0.04)"
+    },
+    {
+      "name": "Fowler, Rickie",
+      "skill": 0.517,
+      "adjustment": -0.065,
+      "notes": "DG fit -0.07 (hist +0.15, fit +0.02)"
+    },
+    {
+      "name": "Straka, Sepp",
+      "skill": 0.198,
+      "adjustment": 0.222,
+      "notes": "DG fit +0.22 (hist +0.15, fit +0.04)"
+    },
+    {
+      "name": "Woods, Tiger",
+      "skill": -1.301,
+      "adjustment": -0.269,
+      "notes": "DG fit -0.27 (hist +0.10, fit +0.04)"
+    }
+  ]
+}

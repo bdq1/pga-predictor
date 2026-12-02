@@ -1,0 +1,234 @@
+{
+  "event": "Hero World Challenge",
+  "course": "Albany GC",
+  "date": "2026-12-03",
+  "sims": 40000,
+  "cut_line": 50,
+  "params": {
+    "sigma_form": 1.0,
+    "sigma_round": 2.6
+  },
+  "field_size": 20,
+  "results": [
+    {
+      "name": "Scheffler, Scottie",
+      "skill": 2.894,
+      "win_pct": 22.09,
+      "top5_pct": 61.72,
+      "top10_pct": 84.45,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 5.4,
+      "notes": "DG fit +0.11 (hist +0.19, fit -0.04)"
+    },
+    {
+      "name": "Schauffele, Xander",
+      "skill": 1.841,
+      "win_pct": 7.86,
+      "top5_pct": 36.12,
+      "top10_pct": 64.8,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 8.5,
+      "notes": "DG fit +0.25 (hist +0.06, fit -0.06)"
+    },
+    {
+      "name": "Young, Cameron",
+      "skill": 1.629,
+      "win_pct": 6.19,
+      "top5_pct": 31.51,
+      "top10_pct": 59.94,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.1,
+      "notes": "DG fit +0.25 (hist +0.08, fit -0.07)"
+    },
+    {
+      "name": "Kim, Si Woo",
+      "skill": 1.594,
+      "win_pct": 6.01,
+      "top5_pct": 30.88,
+      "top10_pct": 59.42,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.2,
+      "notes": "DG fit +0.08 (hist -0.05, fit +0.04)"
+    },
+    {
+      "name": "Fitzpatrick, Matt",
+      "skill": 1.505,
+      "win_pct": 5.49,
+      "top5_pct": 28.76,
+      "top10_pct": 56.24,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.6,
+      "notes": "DG fit -0.17 (hist +0.04, fit -0.01)"
+    },
+    {
+      "name": "Spaun, J.J.",
+      "skill": 1.5,
+      "win_pct": 5.46,
+      "top5_pct": 28.8,
+      "top10_pct": 56.71,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.5,
+      "notes": "DG fit +0.06 (hist +0.01, fit +0.02)"
+    },
+    {
+      "name": "Gotterup, Chris",
+      "skill": 1.472,
+      "win_pct": 5.26,
+      "top5_pct": 27.84,
+      "top10_pct": 56.05,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.7,
+      "notes": "DG fit -0.02 (hist -0.06, fit -0.10)"
+    },
+    {
+      "name": "Burns, Sam",
+      "skill": 1.478,
+      "win_pct": 5.19,
+      "top5_pct": 28.1,
+      "top10_pct": 56.46,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.6,
+      "notes": "DG fit -0.19 (hist +0.05, fit -0.07)"
+    },
+    {
+      "name": "Kim, Tom",
+      "skill": 1.479,
+      "win_pct": 4.93,
+      "top5_pct": 27.94,
+      "top10_pct": 55.87,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.7,
+      "notes": "DG fit +0.30 (hist +0.05, fit +0.03)"
+    },
+    {
+      "name": "Thomas, Justin",
+      "skill": 1.431,
+      "win_pct": 4.84,
+      "top5_pct": 26.92,
+      "top10_pct": 55.07,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.8,
+      "notes": "DG fit +0.36 (hist +0.20, fit -0.04)"
+    },
+    {
+      "name": "Gerard, Ryan",
+      "skill": 1.415,
+      "win_pct": 4.82,
+      "top5_pct": 26.94,
+      "top10_pct": 54.54,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 9.8,
+      "notes": "DG fit +0.13 (hist -0.05, fit -0.02)"
+    },
+    {
+      "name": "Bridgeman, Jacob",
+      "skill": 1.262,
+      "win_pct": 4.04,
+      "top5_pct": 24.14,
+      "top10_pct": 51.32,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.3,
+      "notes": "DG fit -0.22 (hist -0.05, fit -0.00)"
+    },
+    {
+      "name": "Matsuyama, Hideki",
+      "skill": 1.223,
+      "win_pct": 3.98,
+      "top5_pct": 23.09,
+      "top10_pct": 49.64,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.5,
+      "notes": "DG fit +0.08 (hist +0.07, fit +0.00)"
+    },
+    {
+      "name": "MacIntyre, Robert",
+      "skill": 1.209,
+      "win_pct": 3.66,
+      "top5_pct": 22.64,
+      "top10_pct": 49.35,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.6,
+      "notes": "DG fit -0.01 (hist +0.01, fit -0.04)"
+    },
+    {
+      "name": "Brennan, Michael",
+      "skill": 1.096,
+      "win_pct": 3.51,
+      "top5_pct": 21.17,
+      "top10_pct": 46.93,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 10.9,
+      "notes": "DG fit -0.04 (hist -0.05, fit -0.08)"
+    },
+    {
+      "name": "Bradley, Keegan",
+      "skill": 0.889,
+      "win_pct": 2.43,
+      "top5_pct": 17.37,
+      "top10_pct": 41.6,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 11.6,
+      "notes": "DG fit +0.14 (hist +0.05, fit -0.03)"
+    },
+    {
+      "name": "Bhatia, Akshay",
+      "skill": 0.557,
+      "win_pct": 1.63,
+      "top5_pct": 12.81,
+      "top10_pct": 34.26,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 12.6,
+      "notes": "DG fit -0.20 (hist +0.03, fit -0.04)"
+    },
+    {
+      "name": "Fowler, Rickie",
+      "skill": 0.452,
+      "win_pct": 1.29,
+      "top5_pct": 11.36,
+      "top10_pct": 31.86,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 12.9,
+      "notes": "DG fit -0.07 (hist +0.15, fit +0.02)"
+    },
+    {
+      "name": "Straka, Sepp",
+      "skill": 0.42,
+      "win_pct": 1.29,
+      "top5_pct": 11.05,
+      "top10_pct": 31.17,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 13.0,
+      "notes": "DG fit +0.22 (hist +0.15, fit +0.04)"
+    },
+    {
+      "name": "Woods, Tiger",
+      "skill": -1.57,
+      "win_pct": 0.04,
+      "top5_pct": 0.84,
+      "top10_pct": 4.31,
+      "top20_pct": 100.0,
+      "make_cut_pct": 100.0,
+      "exp_finish": 17.9,
+      "notes": "DG fit -0.27 (hist +0.10, fit +0.04)"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+PGA forecast — Hero World Challenge
+Albany GC · 2026-12-03 · 40,000 sims · cut top 50+ties
+
+PART 1 — THE FAVORITES (win%)
+   1. Scottie Scheffler       22.1%  (top5 61.7, top10 84.5)
+   2. Xander Schauffele        7.9%  (top5 36.1, top10 64.8)
+   3. Cameron Young            6.2%  (top5 31.5, top10 59.9)
+   4. Si Woo Kim               6.0%  (top5 30.9, top10 59.4)
+   5. Matt Fitzpatrick         5.5%  (top5 28.8, top10 56.2)
+   6. J.J. Spaun               5.5%  (top5 28.8, top10 56.7)
+   7. Chris Gotterup           5.3%  (top5 27.8, top10 56.0)
+   8. Sam Burns                5.2%  (top5 28.1, top10 56.5)
+   9. Tom Kim                  4.9%  (top5 27.9, top10 55.9)
+  10. Justin Thomas            4.8%  (top5 26.9, top10 55.1)
+  11. Ryan Gerard              4.8%  (top5 26.9, top10 54.5)
+  12. Jacob Bridgeman          4.0%  (top5 24.1, top10 51.3)
+
+PART 2 — THE LONG SHOTS
+ [1] Deep ceiling: Ryan Gerard 54.5%, Jacob Bridgeman 51.3%, Hideki Matsuyama 49.6%, Robert MacIntyre 49.4%, Michael Brennan 46.9%, Keegan Bradley 41.6%
+ [2] Value vs market: Si Woo Kim +1.2 @17, Ryan Gerard +1.0 @21, Xander Schauffele +0.6 @11, Tom Kim +0.5 @19, Jacob Bridgeman +0.4 @23, Robert MacIntyre +0.3 @25
+ [3] Course-fit: Justin Thomas +0.36, Tom Kim +0.30, Xander Schauffele +0.25, Cameron Young +0.25, Sepp Straka +0.22, Keegan Bradley +0.14
+ [4] Reputation gap: Keegan Bradley (OWGR 63/DG 55), Si Woo Kim (OWGR 15/DG 8), Ryan Gerard (OWGR 24/DG 17), Sam Burns (OWGR 10/DG 4), Jacob Bridgeman (OWGR 17/DG 11), Tom Kim (OWGR 28/DG 23)
+
+ SYNTHESIS (multiple lenses): Tom Kim [value+fit+underrated]; Ryan Gerard [ceiling+value+underrated]; Jacob Bridgeman [ceiling+value+underrated]; Keegan Bradley [ceiling+fit+underrated]; Xander Schauffele [value+fit]; Si Woo Kim [value+underrated]; Robert MacIntyre [ceiling+value]
+
+Probabilities only. Even the favourite wins <25% of the time. No betting advice.

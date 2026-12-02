@@ -1,0 +1,466 @@
+{
+  "event": "Hero World Challenge",
+  "course": "Albany GC",
+  "date": "2026-12-03",
+  "sims": 40000,
+  "cut_line": 50,
+  "favorites": [
+    {
+      "player": "Scottie Scheffler",
+      "win": 22.09,
+      "top5": 61.72,
+      "top10": 84.45,
+      "make_cut": 100.0,
+      "win_rank": 1
+    },
+    {
+      "player": "Xander Schauffele",
+      "win": 7.86,
+      "top5": 36.12,
+      "top10": 64.8,
+      "make_cut": 100.0,
+      "win_rank": 2
+    },
+    {
+      "player": "Cameron Young",
+      "win": 6.19,
+      "top5": 31.51,
+      "top10": 59.94,
+      "make_cut": 100.0,
+      "win_rank": 3
+    },
+    {
+      "player": "Si Woo Kim",
+      "win": 6.01,
+      "top5": 30.88,
+      "top10": 59.42,
+      "make_cut": 100.0,
+      "win_rank": 4
+    },
+    {
+      "player": "Matt Fitzpatrick",
+      "win": 5.49,
+      "top5": 28.76,
+      "top10": 56.24,
+      "make_cut": 100.0,
+      "win_rank": 5
+    },
+    {
+      "player": "J.J. Spaun",
+      "win": 5.46,
+      "top5": 28.8,
+      "top10": 56.71,
+      "make_cut": 100.0,
+      "win_rank": 6
+    },
+    {
+      "player": "Chris Gotterup",
+      "win": 5.26,
+      "top5": 27.84,
+      "top10": 56.05,
+      "make_cut": 100.0,
+      "win_rank": 7
+    },
+    {
+      "player": "Sam Burns",
+      "win": 5.19,
+      "top5": 28.1,
+      "top10": 56.46,
+      "make_cut": 100.0,
+      "win_rank": 8
+    },
+    {
+      "player": "Tom Kim",
+      "win": 4.93,
+      "top5": 27.94,
+      "top10": 55.87,
+      "make_cut": 100.0,
+      "win_rank": 9
+    },
+    {
+      "player": "Justin Thomas",
+      "win": 4.84,
+      "top5": 26.92,
+      "top10": 55.07,
+      "make_cut": 100.0,
+      "win_rank": 10
+    },
+    {
+      "player": "Ryan Gerard",
+      "win": 4.82,
+      "top5": 26.94,
+      "top10": 54.54,
+      "make_cut": 100.0,
+      "win_rank": 11
+    },
+    {
+      "player": "Jacob Bridgeman",
+      "win": 4.04,
+      "top5": 24.14,
+      "top10": 51.32,
+      "make_cut": 100.0,
+      "win_rank": 12
+    },
+    {
+      "player": "Hideki Matsuyama",
+      "win": 3.98,
+      "top5": 23.09,
+      "top10": 49.64,
+      "make_cut": 100.0,
+      "win_rank": 13
+    },
+    {
+      "player": "Robert MacIntyre",
+      "win": 3.66,
+      "top5": 22.64,
+      "top10": 49.35,
+      "make_cut": 100.0,
+      "win_rank": 14
+    },
+    {
+      "player": "Michael Brennan",
+      "win": 3.51,
+      "top5": 21.17,
+      "top10": 46.93,
+      "make_cut": 100.0,
+      "win_rank": 15
+    }
+  ],
+  "long_shots": {
+    "ceiling": [
+      {
+        "player": "Ryan Gerard",
+        "win": 4.82,
+        "top5": 26.94,
+        "top10": 54.54,
+        "make_cut": 100.0,
+        "std": 2.71,
+        "win_rank": 11,
+        "ceiling": 54.54
+      },
+      {
+        "player": "Jacob Bridgeman",
+        "win": 4.04,
+        "top5": 24.14,
+        "top10": 51.32,
+        "make_cut": 100.0,
+        "std": 2.7,
+        "win_rank": 12,
+        "ceiling": 51.32
+      },
+      {
+        "player": "Hideki Matsuyama",
+        "win": 3.98,
+        "top5": 23.09,
+        "top10": 49.64,
+        "make_cut": 100.0,
+        "std": 2.68,
+        "win_rank": 13,
+        "ceiling": 49.64
+      },
+      {
+        "player": "Robert MacIntyre",
+        "win": 3.66,
+        "top5": 22.64,
+        "top10": 49.35,
+        "make_cut": 100.0,
+        "std": 2.72,
+        "win_rank": 14,
+        "ceiling": 49.35
+      },
+      {
+        "player": "Michael Brennan",
+        "win": 3.51,
+        "top5": 21.17,
+        "top10": 46.93,
+        "make_cut": 100.0,
+        "std": 2.79,
+        "win_rank": 15,
+        "ceiling": 46.93
+      },
+      {
+        "player": "Keegan Bradley",
+        "win": 2.43,
+        "top5": 17.37,
+        "top10": 41.6,
+        "make_cut": 100.0,
+        "std": 2.7,
+        "win_rank": 16,
+        "ceiling": 41.6
+      }
+    ],
+    "value": [
+      {
+        "player": "Si Woo Kim",
+        "win": 6.01,
+        "top5": 30.88,
+        "top10": 59.42,
+        "make_cut": 100.0,
+        "mkt_win": 4.81,
+        "dg_win": 5.24,
+        "edge": 1.2,
+        "odds": 17.07,
+        "dg_agrees": true
+      },
+      {
+        "player": "Ryan Gerard",
+        "win": 4.82,
+        "top5": 26.94,
+        "top10": 54.54,
+        "make_cut": 100.0,
+        "mkt_win": 3.82,
+        "dg_win": 4.26,
+        "edge": 1.0,
+        "odds": 21.49,
+        "dg_agrees": true
+      },
+      {
+        "player": "Xander Schauffele",
+        "win": 7.86,
+        "top5": 36.12,
+        "top10": 64.8,
+        "make_cut": 100.0,
+        "mkt_win": 7.29,
+        "dg_win": 8.42,
+        "edge": 0.57,
+        "odds": 11.27,
+        "dg_agrees": true
+      },
+      {
+        "player": "Tom Kim",
+        "win": 4.93,
+        "top5": 27.94,
+        "top10": 55.87,
+        "make_cut": 100.0,
+        "mkt_win": 4.41,
+        "dg_win": 4.81,
+        "edge": 0.52,
+        "odds": 18.63,
+        "dg_agrees": true
+      },
+      {
+        "player": "Jacob Bridgeman",
+        "win": 4.04,
+        "top5": 24.14,
+        "top10": 51.32,
+        "make_cut": 100.0,
+        "mkt_win": 3.64,
+        "dg_win": 3.46,
+        "edge": 0.4,
+        "odds": 22.58,
+        "dg_agrees": false
+      },
+      {
+        "player": "Robert MacIntyre",
+        "win": 3.66,
+        "top5": 22.64,
+        "top10": 49.35,
+        "make_cut": 100.0,
+        "mkt_win": 3.32,
+        "dg_win": 3.42,
+        "edge": 0.34,
+        "odds": 24.77,
+        "dg_agrees": false
+      }
+    ],
+    "fit": [
+      {
+        "player": "Justin Thomas",
+        "win": 4.84,
+        "top5": 26.92,
+        "top10": 55.07,
+        "make_cut": 100.0,
+        "fit": 0.36,
+        "hist": 0.2,
+        "coursefit": -0.04,
+        "win_rank": 10
+      },
+      {
+        "player": "Tom Kim",
+        "win": 4.93,
+        "top5": 27.94,
+        "top10": 55.87,
+        "make_cut": 100.0,
+        "fit": 0.3,
+        "hist": 0.05,
+        "coursefit": 0.03,
+        "win_rank": 9
+      },
+      {
+        "player": "Xander Schauffele",
+        "win": 7.86,
+        "top5": 36.12,
+        "top10": 64.8,
+        "make_cut": 100.0,
+        "fit": 0.25,
+        "hist": 0.06,
+        "coursefit": -0.06,
+        "win_rank": 2
+      },
+      {
+        "player": "Cameron Young",
+        "win": 6.19,
+        "top5": 31.51,
+        "top10": 59.94,
+        "make_cut": 100.0,
+        "fit": 0.25,
+        "hist": 0.08,
+        "coursefit": -0.07,
+        "win_rank": 3
+      },
+      {
+        "player": "Sepp Straka",
+        "win": 1.29,
+        "top5": 11.05,
+        "top10": 31.17,
+        "make_cut": 100.0,
+        "fit": 0.22,
+        "hist": 0.15,
+        "coursefit": 0.04,
+        "win_rank": 19
+      },
+      {
+        "player": "Keegan Bradley",
+        "win": 2.43,
+        "top5": 17.37,
+        "top10": 41.6,
+        "make_cut": 100.0,
+        "fit": 0.14,
+        "hist": 0.05,
+        "coursefit": -0.03,
+        "win_rank": 16
+      }
+    ],
+    "underrated": [
+      {
+        "player": "Keegan Bradley",
+        "win": 2.43,
+        "top5": 17.37,
+        "top10": 41.6,
+        "make_cut": 100.0,
+        "owgr": 63,
+        "dg_rank": 55,
+        "gap": 8
+      },
+      {
+        "player": "Si Woo Kim",
+        "win": 6.01,
+        "top5": 30.88,
+        "top10": 59.42,
+        "make_cut": 100.0,
+        "owgr": 15,
+        "dg_rank": 8,
+        "gap": 7
+      },
+      {
+        "player": "Ryan Gerard",
+        "win": 4.82,
+        "top5": 26.94,
+        "top10": 54.54,
+        "make_cut": 100.0,
+        "owgr": 24,
+        "dg_rank": 17,
+        "gap": 7
+      },
+      {
+        "player": "Sam Burns",
+        "win": 5.19,
+        "top5": 28.1,
+        "top10": 56.46,
+        "make_cut": 100.0,
+        "owgr": 10,
+        "dg_rank": 4,
+        "gap": 6
+      },
+      {
+        "player": "Jacob Bridgeman",
+        "win": 4.04,
+        "top5": 24.14,
+        "top10": 51.32,
+        "make_cut": 100.0,
+        "owgr": 17,
+        "dg_rank": 11,
+        "gap": 6
+      },
+      {
+        "player": "Tom Kim",
+        "win": 4.93,
+        "top5": 27.94,
+        "top10": 55.87,
+        "make_cut": 100.0,
+        "owgr": 28,
+        "dg_rank": 23,
+        "gap": 5
+      }
+    ]
+  },
+  "synthesis": [
+    {
+      "player": "Tom Kim",
+      "lenses": [
+        "value",
+        "fit",
+        "underrated"
+      ],
+      "n": 3,
+      "win": 4.93
+    },
+    {
+      "player": "Ryan Gerard",
+      "lenses": [
+        "ceiling",
+        "value",
+        "underrated"
+      ],
+      "n": 3,
+      "win": 4.82
+    },
+    {
+      "player": "Jacob Bridgeman",
+      "lenses": [
+        "ceiling",
+        "value",
+        "underrated"
+      ],
+      "n": 3,
+      "win": 4.04
+    },
+    {
+      "player": "Keegan Bradley",
+      "lenses": [
+        "ceiling",
+        "fit",
+        "underrated"
+      ],
+      "n": 3,
+      "win": 2.43
+    },
+    {
+      "player": "Xander Schauffele",
+      "lenses": [
+        "value",
+        "fit"
+      ],
+      "n": 2,
+      "win": 7.86
+    },
+    {
+      "player": "Si Woo Kim",
+      "lenses": [
+        "value",
+        "underrated"
+      ],
+      "n": 2,
+      "win": 6.01
+    },
+    {
+      "player": "Robert MacIntyre",
+      "lenses": [
+        "ceiling",
+        "value"
+      ],
+      "n": 2,
+      "win": 3.66
+    }
+  ]
+}
